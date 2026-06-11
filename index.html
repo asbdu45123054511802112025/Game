@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8"
+        <meta name="viewport" content="width=device-width,initial-scale=0.1">
+        <title>Game</title>
+        <style>
+            h1{
+                text-align:center;
+                color:blue;
+            }
+            button{
+                width:150px;
+                height:30px;
+                color:white;
+                background-color:green;
+                border-radius:5px;
+            }
+            b{
+                font-size:25px;
+            }
+            #max{
+                font-size:50px;
+                font-style: italic;
+            }
+            body{
+                background-color: beige;
+            }
+            div{
+                text-align: center;
+                border:2px solid;
+                border-width: 25px;
+                border-color: pink ;
+                border-radius: 20px 2px;
+                width:auto;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Guess The Number From 1 to 10</h1>
+        <div>
+       <b>Enter Number:</b><input id="input"><br><br>
+        <button onclick="check()">Check</button>
+        <p id="box">You're right/wrong</p>
+        <p id="max">You're score:10 </p>
+        </div>
+        
+        <script>
+            var data=document.getElementById("input")
+            var ans=document.getElementById("box")
+            var scored=document.getElementById("max")
+            var rnum=Math.floor(Math.random()*10)+1
+            var score=10
+            function check()
+            {
+                
+                var enternumber=data.value
+                if(enternumber==rnum)
+            {
+                console.log("Right")
+                alert("You're Won!")
+                box.textContent="RIGHT"
+            }
+            else{
+                console.log("wrong")
+                box.textContent="WRONG"
+                score=score-1
+                max.textContent="Score:"+score
+                
+
+                
+                
+            }
+            }
+        </script>
+    </body>
+</html>
